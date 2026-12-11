@@ -50,7 +50,7 @@ const Intro = () => {
           <a href="https://github.com/Abdelrahman0000/" target="_blank" rel="noreferrer" aria-label="GitHub">
             <img src={Github} alt="" />
           </a>
-          <a href="https://www.linkedin.com/in/abdelrahman-samir-khalifa-05a881216/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+          <a href="https://www.linkedin.com/in/abdelrahman-khalifa-05a881216/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
             <img src={LinkedIn} alt="" />
           </a>
           <a className="i-wa" href="https://wa.me/201098253130" target="_blank" rel="noreferrer" aria-label="WhatsApp">
