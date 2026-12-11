@@ -22,7 +22,7 @@ const Intro = () => {
         <div className="i-name">
           <span className="i-kicker">
             <i className="live-dot" />
-            Front-End Developer · React.js & TypeScript
+            Full-Stack Engineer · React.js · TypeScript · NestJS
           </span>
           <span className="i-hello" style={{ color: darkMode ? "white" : "" }}>
             Abdelrahman
