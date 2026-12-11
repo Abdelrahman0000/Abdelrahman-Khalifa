@@ -19,7 +19,7 @@ const Footer = () => {
             <Gitub color="white" size={"3rem"} />
           </a>
           <a
-            href="https://www.linkedin.com/in/abdelrahman-samir-khalifa-05a881216/"
+            href="https://www.linkedin.com/in/abdelrahman-khalifa-05a881216/"
             target="_blank"
             rel="noreferrer"
             aria-label="LinkedIn"
