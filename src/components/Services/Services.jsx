@@ -22,7 +22,7 @@ const Services = () => {
           React, TypeScript, React Query, Redux, Tailwind, and SCSS — wired to
           REST, reviewed in Git, and released on schedule.
         </span>
-        <a href="/Abdelrahman-Kalefa-CV.pdf" download>
+        <a href="/1-Abdelrahman-Khalifa-CV.pdf" download="Abdelrahman-Khalifa-CV.pdf">
           <button className="button s-button">Download CV</button>
         </a>
         <div className="blur s-blur1 tone-gold"></div>
