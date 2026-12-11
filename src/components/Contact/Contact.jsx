@@ -29,7 +29,7 @@ const Contact = () => {
               +20 109 825 3130
             </a>
             <a
-              href="https://www.linkedin.com/in/abdelrahman-samir-khalifa-05a881216/"
+              href="https://www.linkedin.com/in/abdelrahman-khalifa-05a881216/"
               target="_blank"
               rel="noreferrer"
             >
